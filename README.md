@@ -247,7 +247,7 @@ $ git push origin main --tags
 ---
 
 ## Workflow Scheme
+<img width="572" height="495" alt="Screenshot 2026-03-25 162236" src="https://github.com/user-attachments/assets/f8ca4207-18ac-42b3-8f40-f87411e48d09" />
 
-![[Pasted image 20260325162240.png]]
 # References
 
